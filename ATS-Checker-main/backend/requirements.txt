@@ -1,0 +1,9 @@
+flask
+python-docx
+PyPDF2
+python-dotenv
+requests
+google-genai
+Flask-SQLAlchemy
+gunicorn
+markupsafe==2.0.1
